@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_run_datetime": "2026-11-28T17:31:02Z",
+    "last_run_datetime": "2026-11-30T22:25:01Z",
     "schema_version": "2.1.0",
     "description": "Tier-aware pricing rows with explicit input and output token prices."
   },
@@ -1031,7 +1031,7 @@
     {
       "pricing_id": "anthropic-claude-sonnet-4.5-batch-standardapi",
       "model_id": "claude-sonnet-4.5",
-      "display_name": "Claude Sonnet 4.5",
+      "display_name": "Claude Sonnet 4.5 (retired)",
       "provider_id": "anthropic",
       "service_tier": "batch",
       "context_window": null,
@@ -1039,7 +1039,7 @@
       "category": "standard_api",
       "billing_variant": null,
       "currency": "USD",
-      "is_active": true,
+      "is_active": false,
       "input_price": 1.5,
       "input_unit": "per_1M_tokens",
       "cached_input_price": null,
@@ -1060,7 +1060,7 @@
     {
       "pricing_id": "anthropic-claude-sonnet-4.5-standard-standardapi",
       "model_id": "claude-sonnet-4.5",
-      "display_name": "Claude Sonnet 4.5",
+      "display_name": "Claude Sonnet 4.5 (retired)",
       "provider_id": "anthropic",
       "service_tier": "standard",
       "context_window": null,
@@ -1068,7 +1068,7 @@
       "category": "standard_api",
       "billing_variant": null,
       "currency": "USD",
-      "is_active": true,
+      "is_active": false,
       "input_price": 3.0,
       "input_unit": "per_1M_tokens",
       "cached_input_price": null,
