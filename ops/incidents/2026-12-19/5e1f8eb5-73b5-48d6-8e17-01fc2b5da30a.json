@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "incident_id": "32deeb9d-cf88-43c6-9a3b-df0160bdaddf",
+  "run_id": "5e1f8eb5-73b5-48d6-8e17-01fc2b5da30a",
+  "pipeline": "colonial-daily-scrape",
+  "repo": "Climate-Offsets-for-AI-Responsibility/cofair-colonial",
+  "workflow": "Daily Pricing Scraper",
+  "status": "degraded",
+  "started_at": "2026-12-19T14:58:37Z",
+  "finished_at": "2026-12-19T14:59:01Z",
+  "commit_sha": "f07d9e4e6f0b0cf3a3692002098b008b68051177",
+  "workflow_run_id": "50501699316",
+  "workflow_run_url": "https://github.com/Climate-Offsets-for-AI-Responsibility/cofair-colonial/actions/runs/50501699316",
+  "artifact_links": [
+    "https://github.com/Climate-Offsets-for-AI-Responsibility/cofair-colonial/actions/runs/50501699316#artifacts"
+  ],
+  "remediation": {
+    "attempted": true,
+    "actions": [
+      "qwen",
+      "xai"
+    ],
+    "result": "success",
+    "autonomy_tier": 0
+  },
+  "verification": {
+    "passed": false,
+    "checks": []
+  },
+  "context": {
+    "row_count": 420
+  }
+}
