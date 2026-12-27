@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T15:20:50Z",
-  "pricing_snapshot_date": "2026-12-26",
+  "generated_at": "2026-12-27T16:03:38Z",
+  "pricing_snapshot_date": "2026-12-27",
   "corpus_version": "3.0.0",
   "chat_corpus_version": "2.0.0",
   "output_policy_version": "4.0.0",
@@ -354533,7 +354533,7 @@
           "ANTHROPIC_API_KEY"
         ],
         "purpose": "weekly task billing runs",
-        "configured": true
+        "configured": false
       },
       "openai": {
         "env": [
@@ -354541,7 +354541,7 @@
           "OPENAI_API_KEY"
         ],
         "purpose": "weekly task billing runs",
-        "configured": true
+        "configured": false
       },
       "google": {
         "env": [
@@ -354550,7 +354550,7 @@
           "GOOGLE_API_KEY"
         ],
         "purpose": "weekly task billing runs",
-        "configured": true
+        "configured": false
       },
       "xai": {
         "env": [
@@ -354558,7 +354558,7 @@
           "XAI_API_KEY"
         ],
         "purpose": "weekly task billing runs",
-        "configured": true
+        "configured": false
       },
       "aws": {
         "env": [
@@ -354568,7 +354568,7 @@
           "AWS_ACCESS_KEY_ID"
         ],
         "purpose": "weekly task billing runs + tokenizer ledger (Bedrock Converse)",
-        "configured": true
+        "configured": false
       },
       "deepseek": {
         "env": [
@@ -354576,7 +354576,7 @@
           "DEEPSEEK_API_KEY"
         ],
         "purpose": "weekly task billing runs",
-        "configured": true
+        "configured": false
       },
       "qwen": {
         "env": [
@@ -354584,11 +354584,19 @@
           "QWEN_API_KEY"
         ],
         "purpose": "weekly task billing runs",
-        "configured": true
+        "configured": false
       }
     },
-    "missing_providers": [],
-    "env_visible_to_builder": true,
+    "missing_providers": [
+      "anthropic",
+      "openai",
+      "google",
+      "xai",
+      "aws",
+      "deepseek",
+      "qwen"
+    ],
+    "env_visible_to_builder": false,
     "ready_for_live_runs": false
   },
   "provider_health": {
@@ -357659,7 +357667,7 @@
   },
   "window": {
     "first_date": "2026-09-03",
-    "last_date": "2026-12-26",
-    "snapshot_count": 112
+    "last_date": "2026-12-27",
+    "snapshot_count": 113
   }
 }
